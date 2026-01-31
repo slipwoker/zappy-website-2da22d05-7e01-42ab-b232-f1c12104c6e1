@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://universe-2da22d05.zappy5.app/sitemap.xml

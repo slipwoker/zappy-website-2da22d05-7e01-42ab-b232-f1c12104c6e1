@@ -1,0 +1,85 @@
+# Universe — Generative Engine Optimization Map
+
+> A גיימינג ומסחר דיגיטלי business.
+
+---
+
+## Pages
+
+### Home
+https://universe-2da22d05.zappy5.app
+
+### Accounts Showcase
+https://universe-2da22d05.zappy5.app/accounts
+
+### About & Trust
+https://universe-2da22d05.zappy5.app/about
+
+### Contact
+https://universe-2da22d05.zappy5.app/contact
+
+### Products
+https://universe-2da22d05.zappy5.app/products
+המוצרים שלנו - Universe
+
+### Cart
+https://universe-2da22d05.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://universe-2da22d05.zappy5.app/checkout
+תשלום
+
+### Login
+https://universe-2da22d05.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://universe-2da22d05.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://universe-2da22d05.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://universe-2da22d05.zappy5.app/product/:slug
+פרטי המוצר - Universe
+
+### Category
+https://universe-2da22d05.zappy5.app/category/:slug
+מוצרים - Universe
+
+## Legal & Policy
+
+### Privacy Policy
+https://universe-2da22d05.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://universe-2da22d05.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://universe-2da22d05.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Universe
+Universe is a business in the גיימינג ומסחר דיגיטלי industry.
+
+## Target Audience
+שחקני Fortnite
+
+## Industry
+גיימינג ומסחר דיגיטלי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://universe-2da22d05.zappy5.app/sitemap.xml
+- **Robots.txt**: https://universe-2da22d05.zappy5.app/robots.txt
